@@ -97,7 +97,7 @@ Response Body
 ```
 
 5. 도시 별 방 조회
-- [GET] /rooms
+- [GET] /cities/{cityId}/rooms
 ```
 Request Body
 
