@@ -1,5 +1,5 @@
 1. 도시조회 
--   url : [GET] /cites
+- [GET] /cites
 ```
 Response Body
 
