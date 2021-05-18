@@ -1,5 +1,5 @@
 1. 도시조회 
-- [GET] /cites
+- [GET] /cities
 ```
 Response Body
 
@@ -34,7 +34,7 @@ city :
 ```
 
 2. 도시별 요금 조회
-- [GET] /cites/{cityId}/prices
+- [GET] /cities/{cityId}/prices
 ```
 Response Body
 
