@@ -198,5 +198,30 @@ http://52.78.158.138:8080/swagger-ui.html#
   ]
 }
 
-
+```
+2. 방 상세 조회
+[GET] /rooms/{roomId}
+```
+{
+  "room": {
+    "id": 1,
+    "title": "인천공항과 가까운 송림동, 인천숙소입니다.",
+    "description": "침실과 주방이 분리되어 있는 1.5룸 숙소로 도보로 3분거리에 전통시장과 대형 마트가 가까이 있고, 교통도 편리합니다. 여러분도 이곳에서 즐거운 행복 만들어가시길 바랍니다.",
+    "pricePerDay": 60000,
+    "roomType": "아파트",
+    "bed": 1,
+    "maxGuest": 2,
+    "bathroom": 1
+  },
+  "location": {
+    "latitude": 37.47965,
+    "longitude": 126.64642
+  },
+  "thumbImage": "https://a0.muscache.com/im/pictures/33f486e0-d180-48c1-81e9-7aed9fbfeb4a.jpg?im_w=720",
+  "detailImages": [
+    "https://a0.muscache.com/im/pictures/3bea6518-9d84-4427-8553-622189e5aca1.jpg?im_w=720",
+    "https://a0.muscache.com/im/pictures/b401b1f4-40e0-43e6-b871-cb0141e6dc70.jpg?im_w=720",
+    "https://a0.muscache.com/im/pictures/2600e790-68ef-4726-83aa-d8e49077c7c6.jpg?im_w=720"
+  ]
+}
 ```
