@@ -232,8 +232,10 @@ http://52.78.158.138:8080/swagger-ui.html#
 3. 도시, 날짜 설정 후 예약 가능한 방들의 가격보기 
 
 [GET] /rooms/prices
-ex) http://52.78.158.138:8080/rooms/prices?checkIn=2021-05-20&checkOut=2021-05-25&cityName=인천
 ```
+request
+http://52.78.158.138:8080/rooms/prices?checkIn=2021-05-20&checkOut=2021-05-25&cityName=인천
+
 response
 {
   "averagePrice": 70000,
