@@ -233,10 +233,12 @@ http://52.78.158.138:8080/swagger-ui.html#
 
 [GET] /rooms/prices
 ```
-request
+Request Body
+
 http://52.78.158.138:8080/rooms/prices?checkIn=2021-05-20&checkOut=2021-05-25&cityName=인천
 
-response
+Response Body
+
 {
   "averagePrice": 70000,
   "allPrices": [
