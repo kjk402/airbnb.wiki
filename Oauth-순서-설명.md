@@ -1,4 +1,4 @@
-##Oauth 순서
+#Oauth 순서
 
 
 1. github.com 에서 인증해주세요.
@@ -12,6 +12,7 @@ https://github.com/login/oauth/authorize?client_id=4bdf86ae6f902ecb6b59&scope=us
 ```
 https://github.com/login/oauth/authorize?client_id=520492e67c5fff6e4250&scope=user
 ```
+
 
 
 2. callback url로 코드 받으시면 됩니다.
@@ -30,6 +31,7 @@ localhost:3000
 ```
 airbnb://
 ```
+
 
 
 3. 받은 code로 API에 login [POST]요청 보내주세요
