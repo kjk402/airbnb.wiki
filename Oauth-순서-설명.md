@@ -1,4 +1,5 @@
-#Oauth 순서
+##Oauth 순서
+
 
 1. github.com 에서 인증해주세요.
  * FE client_id: 4bdf86ae6f902ecb6b59
@@ -11,6 +12,7 @@ https://github.com/login/oauth/authorize?client_id=4bdf86ae6f902ecb6b59&scope=us
 ```
 https://github.com/login/oauth/authorize?client_id=520492e67c5fff6e4250&scope=user
 ```
+
 
 2. callback url로 코드 받으시면 됩니다.
    
@@ -28,6 +30,7 @@ localhost:3000
 ```
 airbnb://
 ```
+
 
 3. 받은 code로 API에 login [POST]요청 보내주세요
    params : code, typeCode
@@ -49,6 +52,7 @@ Response
        "token": "eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE2MjI1MTQ1NjIsInVzZXJJZCI6ImtqazQwMiJ9.vE7k5R2-f5qOz6Jzntf0rd2s6R7hpgz5e6jsGbZFvHE"
 }
 ```
+
 
 4. 받은 token을 활용하여 예약하기, 예약취소하기, 예약내역보기 시에 Header에 포함시켜주세요.
 
